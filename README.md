@@ -39,6 +39,6 @@ A modern and responsive homepage for an online electronics store. The project sh
 
 ## 📸 Screenshots
 
-![Homepage](task2/img/homes1.png)  
-![Products](task2/img/homes2.png)  
-![Offers](task2/img/homes3.png)
+![Homepage](img/homes1.png)  
+![Products](img/homes2.png)  
+![Offers](img/homes3.png)
